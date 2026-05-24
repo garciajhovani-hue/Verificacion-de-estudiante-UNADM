@@ -1,63 +1,75 @@
-export default function VerificacionUNADM() {
-  return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center p-6">
-      <div className="bg-white shadow-2xl rounded-3xl max-w-2xl w-full overflow-hidden border border-gray-300">
-        <div className="bg-white p-6 border-b border-gray-200">
-          <img
-            src="/logos-Edu_UnADM.png"
-            alt="SEP y UnADM"
-            className="w-full object-contain"
-          />
-        </div>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificación de Estudiante</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
 
-        <div className="p-8 text-center">
-          <h1 className="text-5xl font-extrabold text-green-900 mb-4 tracking-tight">
-            VERIFICACIÓN DE ESTUDIANTE
-          </h1>
+<body class="min-h-screen bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center p-6">
 
-          <div className="w-40 h-1 bg-yellow-600 mx-auto rounded-full mb-6"></div>
+  <div class="bg-white shadow-2xl rounded-3xl max-w-2xl w-full overflow-hidden border border-gray-300">
 
-          <p className="text-gray-600 text-lg mb-8">
-            Escanea el código QR para verificar la validez de la condición de estudiante.
-          </p>
-
-          <div className="flex justify-center mb-10">
-            <img
-              src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://verificacionunadem.mx/folio/2026-ES241103584"
-              alt="QR de verificación"
-              className="rounded-3xl border border-gray-300 shadow-lg"
-            />
-          </div>
-
-          <div className="flex flex-col items-center gap-4 mb-10">
-            <div className="w-20 h-20 rounded-full bg-green-800 flex items-center justify-center text-white text-5xl font-bold shadow-lg">
-              ✓
-            </div>
-
-            <h2 className="text-2xl font-bold text-green-900 uppercase tracking-wide">
-              Estatus
-            </h2>
-
-            <div className="bg-green-900 text-white px-10 py-3 rounded-2xl text-3xl font-extrabold shadow-lg tracking-wider">
-              VIGENTE
-            </div>
-          </div>
-
-          <div className="bg-gray-100 border border-gray-200 rounded-3xl p-6 text-left shadow-inner">
-            <p className="text-2xl font-bold text-green-900 leading-relaxed text-center">
-              Institución pública y gratuita de educación superior en línea
-            </p>
-          </div>
-
-          <p className="text-sm text-gray-500 mt-8 leading-relaxed">
-            La presente verificación confirma la condición de estudiante activo(a)
-            en la Universidad Abierta y a Distancia de México (UnADM).
-          </p>
-
-          <div className="mt-8 h-4 bg-yellow-700 rounded-full opacity-80"></div>
-        </div>
-      </div>
+    <div class="bg-white p-6 border-b border-gray-200">
+      <img
+        src="logos-Edu_UnADM.png"
+        alt="SEP y UnADM"
+        class="w-full object-contain"
+      />
     </div>
-  );
-}
 
+    <div class="p-8 text-center">
+
+      <h1 class="text-5xl font-extrabold text-green-900 mb-4 tracking-tight">
+        VERIFICACIÓN DE ESTUDIANTE
+      </h1>
+
+      <div class="w-40 h-1 bg-yellow-600 mx-auto rounded-full mb-6"></div>
+
+      <p class="text-gray-600 text-lg mb-8">
+        Escanea el código QR para verificar la validez de la condición de estudiante.
+      </p>
+
+      <div class="flex justify-center mb-10">
+        <img
+          src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://verificacionunadem.mx/folio/2026-ES241103584"
+          alt="QR de verificación"
+          class="rounded-3xl border border-gray-300 shadow-lg"
+        />
+      </div>
+
+      <div class="flex flex-col items-center gap-4 mb-10">
+
+        <div class="w-20 h-20 rounded-full bg-green-800 flex items-center justify-center text-white text-5xl font-bold shadow-lg">
+          ✓
+        </div>
+
+        <h2 class="text-2xl font-bold text-green-900 uppercase tracking-wide">
+          Estatus
+        </h2>
+
+        <div class="bg-green-900 text-white px-10 py-3 rounded-2xl text-3xl font-extrabold shadow-lg tracking-wider">
+          VIGENTE
+        </div>
+
+      </div>
+
+      <div class="bg-gray-100 border border-gray-200 rounded-3xl p-6 text-left shadow-inner">
+        <p class="text-2xl font-bold text-green-900 leading-relaxed text-center">
+          Institución pública y gratuita de educación superior en línea
+        </p>
+      </div>
+
+      <p class="text-sm text-gray-500 mt-8 leading-relaxed">
+        La presente verificación confirma la condición de estudiante activo(a)
+        en la Universidad Abierta y a Distancia de México (UnADM).
+      </p>
+
+      <div class="mt-8 h-4 bg-yellow-700 rounded-full opacity-80"></div>
+
+    </div>
+  </div>
+
+</body>
+</html>
